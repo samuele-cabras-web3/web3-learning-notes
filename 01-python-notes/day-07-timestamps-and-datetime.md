@@ -13,7 +13,7 @@
 * **Common Format Codes:** `%Y` (4-digit year), `%m` (month 01–12), `%d` (day 01–31), `%H` (hour 00–23), `%M` (minute 00–59), `%S` (second 00–59).
 
 ```python
-from datetime import datetime
+from datetime import datetime, timezone
 
 timestamp_str = "1732824000"
 

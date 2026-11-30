@@ -16,6 +16,7 @@
 1. **Install the Library:** Run `pip install python-dotenv` in the terminal so Python can read `.env` files.
 2. **Create `.env` & Update `.gitignore`:** Create a file named `.env` in the root folder with `API_KEY=value`, then add `.env` on a new line inside `.gitignore`.
 3. **Load in Python:** Call `load_dotenv()` at the top of the script before reading variables with `os.getenv()`.
+4. **Validate the Key:** Always check taht the key was actually loaded (`if not api_key: raise ValueErro(...)`) so the script stops immediately instead of sending `None` to the API.
 
 ## Controlling Execution with `time` & Loop Exceptions
 

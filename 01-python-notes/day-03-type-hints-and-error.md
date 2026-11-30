@@ -37,16 +37,18 @@ return f"\${price:.6f}"
 
 # 2. Function returning a tuple or None on failure
 def fetch_price(url: str) -> tuple[float, float] | None:
-try:
-response = requests.get(url, timeout=10)
-if response.status_code == 429:
-print("Rate limit exceeded. Wait before retrying.")
-return None
-if response.status_code == 200:
-data = response.json()
-return data["price"], data["change"]
-return None
-except requests.exceptions.Timeout:
-print("Request timed out: no response from server.")
-return None
+    try:
+        response = requests.get(url, timeout=10)
+        if response.status_code == 429:
+            print("Rate limit exceeded. Wait before retrying.")
+            return None
+        if response.status_code == 200:
+            data = response.json()
+            return data["price"], data["change"]
+            return None
+    except requests.exceptions.JSONecodeError:
+        print("Error: Response is not valid JSON.")
+    except requests.exceptions.RequestExceptions as e:
+        print(f"Network error: {e}.")
+        return None
 ```
