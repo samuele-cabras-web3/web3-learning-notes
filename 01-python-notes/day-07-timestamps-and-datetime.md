@@ -8,7 +8,7 @@
 
 ### Key Methods (`datetime` Module)
 
-* **`datetime.fromtimestamp(ts)`:** Converts a numeric Unix timestamp into a Python `datetime` object using local system time.
+* **`datetime.fromtimestamp(ts, tz=timezone.utc)`:** Converts a numeric Unix timestamp into a Python `datetime` object in standard UTC time (recommended over local system time for blockchain data).
 * **`.strftime(format)`:** Converts a `datetime` object into a custom formatted string.
 * **Common Format Codes:** `%Y` (4-digit year), `%m` (month 01–12), `%d` (day 01–31), `%H` (hour 00–23), `%M` (minute 00–59), `%S` (second 00–59).
 
@@ -17,8 +17,8 @@ from datetime import datetime
 
 timestamp_str = "1732824000"
 
-# Always cast the JSON string to int() first
-dt_object = datetime.fromtimestamp(int(timestamp_str))
+# Always cast the JSON string to int() first and specify UTC timezone
+dt_object = datetime.fromtimestamp(int(timestamp_str), tz=timezone.utc)
 readable_date = dt_object.strftime("%Y-%m-%d %H:%M:%S")
 
 print(f"Transaction Date: {readable_date}")

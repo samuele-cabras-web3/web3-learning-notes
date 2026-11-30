@@ -35,9 +35,15 @@ import requests
 url = "https://example.com/data"
 params = {"limit": 5, "currency": "usd"}
 
-response = requests.get(url, params=params, timeout=10)
+try:
+  response = requests.get(url, params=params, timeout=10)
 
-if response.status_code == 200:
+  if response.status_code == 200:
     print("Success:", response.json())
-else:
+  else:
     print(f"Error {response.status_code}: Something went wrong.")
+
+except requests.exceptions.JSONecodeError:
+  print("Error: Server returned 200, but the body is not valid JSON.")
+except requests.exceptions.RequestException as e:
+  print(f"Network error {e}")
