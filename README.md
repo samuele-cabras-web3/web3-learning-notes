@@ -15,6 +15,9 @@ Welcome to my Web3 learning repository. This space collects my daily study notes
 | 05 | [Grouped Error Handling & Graceful Exit](./01-python-notes/day-05-gruped-error-handling.md) | Catching all network and HTTP errors together with `RequestException`, and stopping loops safely with `KeyboardInterrupt`. |
 | 06 | [Nested JSON & Wei Conversion](./01-python-notes/day-06-nested-json-and-wei.md) | Navigating multi-level JSON structures with list slicing and converting Wei strings to ETH. |
 | 07 | [Timestamps & Datetime Module](./01-python-notes/day-07-timestamps-and-datetime.md) | Parsing blockchain Unix timestamps and formatting them into human-readable dates with `datetime`. |
+| 08 | [HTTP POST & JSON-RPC](./01-python-notes/day-08-http-post-and-json-rpc.md) | Sending HTTP POST requests with JSON-RPC payloads to an Ethereum node. |
+| 09 | [RPC Methods & Hex Conversion](./01-python-notes/day-09-rpc-methods-and-hex.md) | Working with Ethereum JSON-RPC methods and converting hexadecimal values. |
+| 10 | [RPC Error Handling](./01-python-notes/day-10-rpc-error-handling.md) | Handling network, HTTP, invalid JSON, and JSON-RPC error responses in Python. |
 
 
 ## Roadmap & Tech Stack
