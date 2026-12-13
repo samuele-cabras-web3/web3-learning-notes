@@ -9,12 +9,12 @@ Welcome to my Web3 learning repository. This space collects my daily study notes
 | Day | Topic | Description |
 | :--- | :--- | :--- |
 | 01 | [HTTP Requests & Status Codes](./01-python-notes/day-01-requests.md) | Making GET requests, handling query parameters, and inspecting HTTP status codes in Python. |
-| 02 | [Parsing JSON Data](./01-python-notes/day-02-json_parsing.md) | Converting raw API responses into Python dictionaries and lists using the `json` module. |
-| 03 | [Type Hints & HTTP Error Handling](./01-python-notes/day-03-type_hints_and_errors.md) | Deducing function input/return types and distinguishing network exceptions (`Timeout`) from HTTP  status code (`429`). |
-| 04 | [Environment Variables & Time Module](./01-python-notes/day-04-env_and_time.md) | Protecting API keys using `.env` files and `python-dotenv`, and pacing automated polling loops with `time.sleep()`. |
-| 05 | [Grouped Error Handling & Graceful Exit](./01-python-notes/day-05-gas_fee_tracker.md) | Catching all network and HTTP errors together with `RequestException`, and stopping loops safely with `KeyboardInterrupt`. |
-| 06 | [Nested JSON & Wei Conversion](./01-python-notes/day-06-nested_json_and_wei.md) | Navigating multi-level JSON structures with list slicing and converting Wei strings to ETH. |
-| 07 | [Timestamps & Datetime Module](./01-python-notes/day-07-timestamps_and_datetime.md) | Parsing blockchain Unix timestamps and formatting them into human-readable dates with `datetime`. |
+| 02 | [Parsing JSON Data](./01-python-notes/day-02-json-parsing.md) | Converting raw API responses into Python dictionaries and lists using the `json` module. |
+| 03 | [Type Hints & HTTP Error Handling](./01-python-notes/day-03-type-hints-and-error.md) | Deducing function input/return types and distinguishing network exceptions (`Timeout`) from HTTP  status code (`429`). |
+| 04 | [Environment Variables & Time Module](./01-python-notes/day-04-env-and-time.md) | Protecting API keys using `.env` files and `python-dotenv`, and pacing automated polling loops with `time.sleep()`. |
+| 05 | [Grouped Error Handling & Graceful Exit](./01-python-notes/day-05-gruped-error-handling.md) | Catching all network and HTTP errors together with `RequestException`, and stopping loops safely with `KeyboardInterrupt`. |
+| 06 | [Nested JSON & Wei Conversion](./01-python-notes/day-06-nested-json-and-wei.md) | Navigating multi-level JSON structures with list slicing and converting Wei strings to ETH. |
+| 07 | [Timestamps & Datetime Module](./01-python-notes/day-07-timestamps-and-datetime.md) | Parsing blockchain Unix timestamps and formatting them into human-readable dates with `datetime`. |
 
 
 ## Roadmap & Tech Stack
